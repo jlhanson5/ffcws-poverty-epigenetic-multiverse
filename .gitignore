@@ -1,0 +1,15 @@
+# FFCWS data may not be redistributed (ICPSR terms of use); never commit data or outputs.
+ICPSR_31622/
+output/
+docs/
+*.rda
+*.RData
+*.rds
+*.dta
+*.sav
+*.csv
+*.tsv
+*.png
+*.pdf
+.Rhistory
+.DS_Store
